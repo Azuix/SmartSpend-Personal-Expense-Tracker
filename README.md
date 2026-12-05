@@ -49,10 +49,6 @@ Configure your database credentials in database.py or your local configuration f
 bash
 python main.py
 
-🖥️ Desktop Application
-
-A Windows executable can be created using PyInstaller.
-
 🎯 Project Objective
 
 The objective of SmartSpend is to provide a simple and efficient way to track personal finances, monitor spending habits and manage income and expenses.
